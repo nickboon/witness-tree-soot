@@ -28,7 +28,7 @@
 <circle 
 	cx="{x}" 
 	cy="{y}" 
-	r="{r}" 
+	r="{r * scale}" 
 	stroke="{stroke}" 
 	stroke-width="{strokeWidth}" 	
 	stroke-opacity={opacity}
