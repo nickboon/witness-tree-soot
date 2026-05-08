@@ -7,14 +7,14 @@
 	export let particles = [];
 	export let interval = 41.6666666667 * 3;
 	export let opacity = 0.2;
-	export let rotationIncrements = 0;
 
 	const particleClassName = 'particle';
 	const rotateAbout = new Rotation();
 
+
 	function transformAll(sprites) {
 		sprites.forEach((sprite) => {
-			sprite.addTransformation(() => rotateAbout.y(sprite, rotationIncrements));
+			sprite.addTransformation(() => rotateAbout.y(sprite, 1));
 		});
 	}
 
@@ -23,14 +23,13 @@
 			particle.x, 
 			particle.y, 
 			particle.z, 
-			particle.r,
+			particle.r, 
 			opacity);
 		sprite.id = particle.id;
 		sprite.class = particleClassName;
 		sprite.type = CircleSvg;
 		sprite.opacity = opacity;
 		sprite.fill = particle.fill;
-		sprite.stroke = particle.stroke;
 
 		return sprite;
 	}
